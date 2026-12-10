@@ -1,0 +1,1 @@
+import{br as c,i as r,bx as i,dj as s}from"./index-G_4PjGGi.js";function o(){const e=c(),t=r(e==null?void 0:e.roles)&&!(e!=null&&e.mustChangePassword);return i({queryKey:["architect-profile",e==null?void 0:e.id],queryFn:()=>s.architectsGetMe(),enabled:t,staleTime:5*60*1e3})}export{o as u};
