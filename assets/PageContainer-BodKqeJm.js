@@ -1,0 +1,1 @@
+import{bk as e}from"./index-Uko8n6FM.js";const n=({name:s,children:t})=>e.jsxs("div",{className:"flex min-w-0 w-full flex-col px-5",children:[e.jsx("h1",{className:"text-foreground text-3xl mb-1 ",children:s}),t]}),o=n;export{o as P};

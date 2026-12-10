@@ -1,0 +1,1 @@
+import{bo as t}from"./index-Uko8n6FM.js";function o(r){const e=t.useRef({value:r,previous:r});return t.useMemo(()=>(e.current.value!==r&&(e.current.previous=e.current.value,e.current.value=r),e.current.previous),[r])}export{o as $};

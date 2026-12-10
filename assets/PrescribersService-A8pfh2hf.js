@@ -1,1 +1,0 @@
-import{gy as n,bh as i}from"./index-G_4PjGGi.js";async function h(s,t,a){const o=new URLSearchParams({Page:"1",Amount:String(a),[s]:t}),e=localStorage.getItem(n),r=await fetch(`${i.ApiURL.replace(/\/$/,"")}/Entities/Prescribers?${o}`,{headers:e?{Authorization:`Bearer ${e}`}:void 0});if(!r.ok)throw new Error(`Prescriber search failed (${r.status})`);return r.json()}export{h as s};
