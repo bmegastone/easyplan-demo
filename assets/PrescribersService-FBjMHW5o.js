@@ -1,1 +1,0 @@
-import{gz as i,bi as n}from"./index-iicAQBoC.js";async function h(s,t,a){const o=new URLSearchParams({Page:"1",Amount:String(a),[s]:t}),e=localStorage.getItem(i),r=await fetch(`${n.ApiURL.replace(/\/$/,"")}/Entities/Prescribers?${o}`,{headers:e?{Authorization:`Bearer ${e}`}:void 0});if(!r.ok)throw new Error(`Prescriber search failed (${r.status})`);return r.json()}export{h as s};
