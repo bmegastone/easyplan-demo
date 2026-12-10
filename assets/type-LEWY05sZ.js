@@ -1,0 +1,1 @@
+import{bM as e,gu as n,ab as a,ac as r}from"./index-1QNdZze8.js";const m=e.string().superRefine((o,t)=>{const s=n(o);s.ok||t.addIssue({code:e.ZodIssueCode.custom,message:s.error})}),i=o=>{const t=n(o);if(!t.ok)throw new Error(t.error);return t.value};e.object({amount:m,type:e.nativeEnum(a),mode:e.nativeEnum(r),file:e.instanceof(FileList)});export{m as p,i as t};
