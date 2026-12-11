@@ -1,0 +1,1 @@
+import{bs as c,bM as a,bo as u}from"./index-lPOItTwJ.js";import{i as n}from"./lotAccess-bxa5HUTb.js";const i=()=>{var e;const s=(e=c())==null?void 0:e.roles,o=n(s),{data:r}=a(o),t=o&&r?r.factoryId??null:void 0;return u.useMemo(()=>({roles:s,userFactoryId:t}),[s,t])};export{i as u};
